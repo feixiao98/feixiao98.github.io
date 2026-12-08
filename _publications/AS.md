@@ -3,7 +3,7 @@ title: "Fully 3D‐Printed Soft Capacitive Sensor of High Toughness and Large Me
 collection: publications
 category: manuscripts
 # permalink: /publication/2009-10-01-paper-title-number-1
-excerpt: ''
+excerpt: '**ESI Highly Cited Paper (Top 1%, September 2026)**'
 date: 2025-01-07
 venue: 'Advanced Science'
 citation: 'Fei Xiao, Zhuoheng Wei, Zhipeng Xu, Hao Wang, Jisen Li, Jian Zhu*'
